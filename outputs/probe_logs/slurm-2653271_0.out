@@ -1,0 +1,52 @@
+Task 0: n_species=25 seed=0 -> outputs/probe_runs/n25_s0
+643 recordings, 25 species (481 train / 162 val)
+Device: cuda
+Note: Illegal Audio-MPEG-Header 0xf61929ff at offset 65010.
+Note: Trying to resync...
+Note: Skipped 86 bytes in input.
+Note: Illegal Audio-MPEG-Header 0x63c6d75d at offset 193557.
+Note: Trying to resync...
+Note: Skipped 54 bytes in input.
+Note: Illegal Audio-MPEG-Header 0x4a0f16a7 at offset 212783.
+Note: Trying to resync...
+Note: Skipped 411 bytes in input.
+  32/643 clips  (6s)
+  64/643 clips  (6s)
+  96/643 clips  (7s)
+  128/643 clips  (7s)
+  160/643 clips  (7s)
+  192/643 clips  (7s)
+  224/643 clips  (7s)
+  256/643 clips  (7s)
+  288/643 clips  (9s)
+  320/643 clips  (9s)
+  352/643 clips  (9s)
+  384/643 clips  (9s)
+  416/643 clips  (10s)
+  448/643 clips  (10s)
+  480/643 clips  (10s)
+  512/643 clips  (10s)
+  544/643 clips  (11s)
+  576/643 clips  (11s)
+  608/643 clips  (11s)
+  640/643 clips  (11s)
+  643/643 clips  (11s)
+0 files failed to load and are dropped
+  mel    logreg seed=0  macro-F1=0.547  acc=0.630
+  mel    mlp    seed=0  macro-F1=0.585  acc=0.654
+  mel    mlp    seed=1  macro-F1=0.550  acc=0.630
+  mel    mlp    seed=2  macro-F1=0.457  acc=0.568
+  linear logreg seed=0  macro-F1=0.572  acc=0.679
+  linear mlp    seed=0  macro-F1=0.372  acc=0.500
+  linear mlp    seed=1  macro-F1=0.440  acc=0.549
+  linear mlp    seed=2  macro-F1=0.478  acc=0.580
+
+                 macro_f1        accuracy       
+                    mean    std     mean    std
+head   frontend                                
+logreg linear      0.572    NaN    0.679    NaN
+       mel         0.547    NaN    0.630    NaN
+mlp    linear      0.430  0.053    0.543  0.040
+       mel         0.531  0.066    0.617  0.045
+
+Chance level (1/25 species): 0.040

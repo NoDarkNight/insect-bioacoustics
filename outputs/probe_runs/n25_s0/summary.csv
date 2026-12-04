@@ -1,0 +1,7 @@
+,,macro_f1,macro_f1,accuracy,accuracy
+,,mean,std,mean,std
+head,frontend,,,,
+logreg,linear,0.572,,0.679,
+logreg,mel,0.547,,0.63,
+mlp,linear,0.43,0.053,0.543,0.04
+mlp,mel,0.531,0.066,0.617,0.045

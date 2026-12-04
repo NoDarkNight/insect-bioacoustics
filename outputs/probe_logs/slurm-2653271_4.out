@@ -1,0 +1,149 @@
+Task 4: n_species=100 seed=1 -> outputs/probe_runs/n100_s1
+3678 recordings, 100 species (2752 train / 926 val)
+Device: cuda
+  32/3678 clips  (4s)
+  64/3678 clips  (4s)
+  96/3678 clips  (4s)
+  128/3678 clips  (5s)
+  160/3678 clips  (5s)
+  192/3678 clips  (6s)
+  224/3678 clips  (6s)
+  256/3678 clips  (6s)
+  288/3678 clips  (6s)
+  320/3678 clips  (7s)
+  352/3678 clips  (7s)
+  384/3678 clips  (8s)
+  416/3678 clips  (8s)
+  448/3678 clips  (8s)
+  480/3678 clips  (8s)
+  512/3678 clips  (8s)
+  544/3678 clips  (9s)
+  576/3678 clips  (9s)
+  608/3678 clips  (9s)
+  640/3678 clips  (10s)
+  672/3678 clips  (10s)
+  704/3678 clips  (10s)
+  736/3678 clips  (10s)
+  768/3678 clips  (10s)
+Note: Illegal Audio-MPEG-Header 0xe0af7de1 at offset 150900.
+Note: Trying to resync...
+Note: Skipped 98 bytes in input.
+  800/3678 clips  (12s)
+  832/3678 clips  (13s)
+  864/3678 clips  (13s)
+  896/3678 clips  (13s)
+  928/3678 clips  (14s)
+Note: Illegal Audio-MPEG-Header 0x5b3c22ee at offset 187705.
+Note: Trying to resync...
+Note: Skipped 116 bytes in input.
+  960/3678 clips  (14s)
+  992/3678 clips  (14s)
+  1024/3678 clips  (14s)
+  1056/3678 clips  (16s)
+  1088/3678 clips  (16s)
+  1120/3678 clips  (16s)
+  1152/3678 clips  (17s)
+  1184/3678 clips  (17s)
+  1216/3678 clips  (17s)
+  1248/3678 clips  (17s)
+  1280/3678 clips  (18s)
+  1312/3678 clips  (19s)
+  1344/3678 clips  (19s)
+  1376/3678 clips  (19s)
+  1408/3678 clips  (20s)
+  1440/3678 clips  (20s)
+  1472/3678 clips  (20s)
+  1504/3678 clips  (21s)
+  1536/3678 clips  (21s)
+  1568/3678 clips  (22s)
+  1600/3678 clips  (22s)
+  1632/3678 clips  (22s)
+  1664/3678 clips  (23s)
+  1696/3678 clips  (23s)
+  1728/3678 clips  (24s)
+  1760/3678 clips  (24s)
+  1792/3678 clips  (24s)
+  1824/3678 clips  (24s)
+  1856/3678 clips  (25s)
+  1888/3678 clips  (25s)
+  1920/3678 clips  (26s)
+  1952/3678 clips  (26s)
+  1984/3678 clips  (26s)
+  2016/3678 clips  (26s)
+  2048/3678 clips  (26s)
+  2080/3678 clips  (27s)
+  2112/3678 clips  (29s)
+  2144/3678 clips  (29s)
+  2176/3678 clips  (29s)
+  2208/3678 clips  (29s)
+  2240/3678 clips  (29s)
+  2272/3678 clips  (29s)
+  2304/3678 clips  (30s)
+  2336/3678 clips  (30s)
+  2368/3678 clips  (32s)
+  2400/3678 clips  (32s)
+  2432/3678 clips  (32s)
+  2464/3678 clips  (32s)
+  2496/3678 clips  (32s)
+  2528/3678 clips  (32s)
+  2560/3678 clips  (33s)
+  2592/3678 clips  (33s)
+  2624/3678 clips  (34s)
+  2656/3678 clips  (34s)
+  2688/3678 clips  (35s)
+  2720/3678 clips  (35s)
+  2752/3678 clips  (36s)
+  2784/3678 clips  (36s)
+  2816/3678 clips  (36s)
+  2848/3678 clips  (36s)
+  2880/3678 clips  (36s)
+  2912/3678 clips  (36s)
+Note: Illegal Audio-MPEG-Header 0x68b787e3 at offset 252360.
+Note: Trying to resync...
+Note: Skipped 37 bytes in input.
+  2944/3678 clips  (37s)
+  2976/3678 clips  (37s)
+  3008/3678 clips  (37s)
+Note: Illegal Audio-MPEG-Header 0x1ae21178 at offset 84887.
+Note: Trying to resync...
+Note: Skipped 390 bytes in input.
+  3040/3678 clips  (37s)
+  3072/3678 clips  (37s)
+  3104/3678 clips  (37s)
+  3136/3678 clips  (37s)
+  3168/3678 clips  (37s)
+  3200/3678 clips  (38s)
+  3232/3678 clips  (38s)
+  3264/3678 clips  (38s)
+  3296/3678 clips  (39s)
+  3328/3678 clips  (39s)
+  3360/3678 clips  (39s)
+  3392/3678 clips  (39s)
+  3424/3678 clips  (39s)
+  3456/3678 clips  (45s)
+  3488/3678 clips  (45s)
+  3520/3678 clips  (45s)
+  3552/3678 clips  (45s)
+  3584/3678 clips  (45s)
+  3616/3678 clips  (45s)
+  3648/3678 clips  (46s)
+  3678/3678 clips  (46s)
+0 files failed to load and are dropped
+  mel    logreg seed=0  macro-F1=0.441  acc=0.604
+  mel    mlp    seed=0  macro-F1=0.344  acc=0.551
+  mel    mlp    seed=1  macro-F1=0.387  acc=0.551
+  mel    mlp    seed=2  macro-F1=0.333  acc=0.528
+  linear logreg seed=0  macro-F1=0.438  acc=0.587
+  linear mlp    seed=0  macro-F1=0.359  acc=0.550
+  linear mlp    seed=1  macro-F1=0.377  acc=0.554
+  linear mlp    seed=2  macro-F1=0.379  acc=0.552
+
+                 macro_f1        accuracy       
+                    mean    std     mean    std
+head   frontend                                
+logreg linear      0.438    NaN    0.587    NaN
+       mel         0.441    NaN    0.604    NaN
+mlp    linear      0.372  0.011    0.552  0.002
+       mel         0.355  0.028    0.543  0.013
+
+Chance level (1/100 species): 0.010

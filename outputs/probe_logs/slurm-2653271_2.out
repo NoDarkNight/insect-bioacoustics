@@ -1,0 +1,50 @@
+Task 2: n_species=25 seed=2 -> outputs/probe_runs/n25_s2
+869 recordings, 25 species (648 train / 221 val)
+Device: cuda
+  32/869 clips  (6s)
+  64/869 clips  (6s)
+  96/869 clips  (6s)
+  128/869 clips  (6s)
+  160/869 clips  (7s)
+  192/869 clips  (7s)
+  224/869 clips  (7s)
+  256/869 clips  (7s)
+  288/869 clips  (8s)
+  320/869 clips  (9s)
+  352/869 clips  (9s)
+  384/869 clips  (9s)
+  416/869 clips  (9s)
+  448/869 clips  (9s)
+  480/869 clips  (10s)
+  512/869 clips  (10s)
+  544/869 clips  (13s)
+  576/869 clips  (13s)
+  608/869 clips  (13s)
+  640/869 clips  (13s)
+  672/869 clips  (14s)
+  704/869 clips  (14s)
+  736/869 clips  (14s)
+  768/869 clips  (14s)
+  800/869 clips  (18s)
+  832/869 clips  (18s)
+  864/869 clips  (18s)
+  869/869 clips  (18s)
+0 files failed to load and are dropped
+  mel    logreg seed=0  macro-F1=0.593  acc=0.715
+  mel    mlp    seed=0  macro-F1=0.545  acc=0.674
+  mel    mlp    seed=1  macro-F1=0.484  acc=0.643
+  mel    mlp    seed=2  macro-F1=0.527  acc=0.629
+  linear logreg seed=0  macro-F1=0.672  acc=0.747
+  linear mlp    seed=0  macro-F1=0.497  acc=0.638
+  linear mlp    seed=1  macro-F1=0.550  acc=0.674
+  linear mlp    seed=2  macro-F1=0.588  acc=0.701
+
+                 macro_f1        accuracy       
+                    mean    std     mean    std
+head   frontend                                
+logreg linear      0.672    NaN    0.747    NaN
+       mel         0.593    NaN    0.715    NaN
+mlp    linear      0.545  0.046    0.671  0.032
+       mel         0.518  0.031    0.649  0.023
+
+Chance level (1/25 species): 0.040

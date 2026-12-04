@@ -1,0 +1,164 @@
+Task 3: n_species=100 seed=0 -> outputs/probe_runs/n100_s0
+3767 recordings, 100 species (2822 train / 945 val)
+Device: cuda
+  32/3767 clips  (4s)
+  64/3767 clips  (5s)
+  96/3767 clips  (5s)
+  128/3767 clips  (5s)
+  160/3767 clips  (5s)
+  192/3767 clips  (5s)
+  224/3767 clips  (5s)
+  256/3767 clips  (5s)
+  288/3767 clips  (8s)
+  320/3767 clips  (9s)
+  352/3767 clips  (9s)
+  384/3767 clips  (9s)
+  416/3767 clips  (9s)
+  448/3767 clips  (9s)
+  480/3767 clips  (9s)
+  512/3767 clips  (9s)
+  544/3767 clips  (12s)
+  576/3767 clips  (12s)
+  608/3767 clips  (12s)
+  640/3767 clips  (12s)
+  672/3767 clips  (12s)
+  704/3767 clips  (12s)
+  736/3767 clips  (12s)
+  768/3767 clips  (12s)
+Note: Illegal Audio-MPEG-Header 0xf61929ff at offset 65010.
+Note: Trying to resync...
+Note: Skipped 86 bytes in input.
+  800/3767 clips  (15s)
+  832/3767 clips  (16s)
+  864/3767 clips  (16s)
+  896/3767 clips  (16s)
+  928/3767 clips  (16s)
+  960/3767 clips  (16s)
+  992/3767 clips  (16s)
+  1024/3767 clips  (16s)
+Note: Illegal Audio-MPEG-Header 0x9f2312bc at offset 486546.
+Note: Trying to resync...
+Note: Skipped 16 bytes in input.
+  1056/3767 clips  (19s)
+  1088/3767 clips  (19s)
+  1120/3767 clips  (19s)
+  1152/3767 clips  (19s)
+  1184/3767 clips  (19s)
+  1216/3767 clips  (19s)
+  1248/3767 clips  (19s)
+  1280/3767 clips  (20s)
+Note: Illegal Audio-MPEG-Header 0x4a0f16a7 at offset 212783.
+Note: Trying to resync...
+Note: Skipped 411 bytes in input.
+  1312/3767 clips  (22s)
+  1344/3767 clips  (22s)
+  1376/3767 clips  (22s)
+  1408/3767 clips  (22s)
+  1440/3767 clips  (22s)
+  1472/3767 clips  (22s)
+  1504/3767 clips  (22s)
+  1536/3767 clips  (22s)
+  1568/3767 clips  (25s)
+  1600/3767 clips  (25s)
+  1632/3767 clips  (25s)
+  1664/3767 clips  (25s)
+  1696/3767 clips  (25s)
+  1728/3767 clips  (25s)
+  1760/3767 clips  (25s)
+  1792/3767 clips  (25s)
+  1824/3767 clips  (29s)
+  1856/3767 clips  (29s)
+  1888/3767 clips  (29s)
+  1920/3767 clips  (29s)
+  1952/3767 clips  (29s)
+  1984/3767 clips  (29s)
+  2016/3767 clips  (29s)
+  2048/3767 clips  (30s)
+  2080/3767 clips  (31s)
+  2112/3767 clips  (31s)
+  2144/3767 clips  (31s)
+  2176/3767 clips  (31s)
+  2208/3767 clips  (32s)
+  2240/3767 clips  (32s)
+  2272/3767 clips  (32s)
+  2304/3767 clips  (32s)
+Note: Illegal Audio-MPEG-Header 0xe0af7de1 at offset 150900.
+Note: Trying to resync...
+Note: Skipped 98 bytes in input.
+Note: Illegal Audio-MPEG-Header 0x75696674 at offset 117070.
+Note: Trying to resync...
+Note: Skipped 62 bytes in input.
+  2336/3767 clips  (34s)
+  2368/3767 clips  (34s)
+  2400/3767 clips  (34s)
+  2432/3767 clips  (34s)
+  2464/3767 clips  (34s)
+Note: Illegal Audio-MPEG-Header 0x63c6d75d at offset 193557.
+Note: Trying to resync...
+Note: Skipped 54 bytes in input.
+  2496/3767 clips  (34s)
+  2528/3767 clips  (34s)
+  2560/3767 clips  (35s)
+  2592/3767 clips  (37s)
+  2624/3767 clips  (37s)
+  2656/3767 clips  (37s)
+  2688/3767 clips  (37s)
+  2720/3767 clips  (37s)
+  2752/3767 clips  (37s)
+  2784/3767 clips  (38s)
+  2816/3767 clips  (38s)
+Note: Illegal Audio-MPEG-Header 0x52458e9c at offset 299300.
+Note: Trying to resync...
+Note: Skipped 7 bytes in input.
+  2848/3767 clips  (39s)
+  2880/3767 clips  (39s)
+  2912/3767 clips  (39s)
+  2944/3767 clips  (39s)
+  2976/3767 clips  (39s)
+  3008/3767 clips  (39s)
+  3040/3767 clips  (39s)
+  3072/3767 clips  (39s)
+Note: Illegal Audio-MPEG-Header 0x68b787e3 at offset 252360.
+Note: Trying to resync...
+Note: Skipped 37 bytes in input.
+  3104/3767 clips  (40s)
+  3136/3767 clips  (40s)
+  3168/3767 clips  (40s)
+  3200/3767 clips  (40s)
+  3232/3767 clips  (40s)
+  3264/3767 clips  (41s)
+  3296/3767 clips  (41s)
+  3328/3767 clips  (41s)
+  3360/3767 clips  (42s)
+  3392/3767 clips  (42s)
+  3424/3767 clips  (42s)
+  3456/3767 clips  (42s)
+  3488/3767 clips  (44s)
+  3520/3767 clips  (44s)
+  3552/3767 clips  (44s)
+  3584/3767 clips  (45s)
+  3616/3767 clips  (47s)
+  3648/3767 clips  (47s)
+  3680/3767 clips  (47s)
+  3712/3767 clips  (47s)
+  3744/3767 clips  (49s)
+  3767/3767 clips  (49s)
+0 files failed to load and are dropped
+  mel    logreg seed=0  macro-F1=0.497  acc=0.611
+  mel    mlp    seed=0  macro-F1=0.398  acc=0.548
+  mel    mlp    seed=1  macro-F1=0.398  acc=0.559
+  mel    mlp    seed=2  macro-F1=0.399  acc=0.557
+  linear logreg seed=0  macro-F1=0.455  acc=0.612
+  linear mlp    seed=0  macro-F1=0.412  acc=0.578
+  linear mlp    seed=1  macro-F1=0.391  acc=0.572
+  linear mlp    seed=2  macro-F1=0.429  acc=0.595
+
+                 macro_f1        accuracy       
+                    mean    std     mean    std
+head   frontend                                
+logreg linear      0.455    NaN    0.612    NaN
+       mel         0.497    NaN    0.611    NaN
+mlp    linear      0.411  0.019    0.582  0.012
+       mel         0.398  0.001    0.554  0.006
+
+Chance level (1/100 species): 0.010
